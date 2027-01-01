@@ -394,7 +394,8 @@
   <rect x="816" y="65" rx="2" ry="2" width="12" height="12" fill="#0e4429" opacity="0"><title>1 contribution on 2026-12-28</title><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="1.462s" fill="freeze"/></rect>
   <rect x="816" y="80" rx="2" ry="2" width="12" height="12" fill="#006d32" opacity="0"><title>7 contributions on 2026-12-29</title><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="1.49s" fill="freeze"/></rect>
   <rect x="816" y="95" rx="2" ry="2" width="12" height="12" fill="#006d32" opacity="0"><title>11 contributions on 2026-12-30</title><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="1.517s" fill="freeze"/></rect>
-  <rect x="816" y="110" rx="2" ry="2" width="12" height="12" fill="#0e4429" opacity="0"><title>4 contributions on 2026-12-31</title><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="1.545s" fill="freeze"/></rect>
+  <rect x="816" y="110" rx="2" ry="2" width="12" height="12" fill="#0e4429" opacity="0"><title>5 contributions on 2026-12-31</title><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="1.545s" fill="freeze"/></rect>
+  <rect x="816" y="125" rx="2" ry="2" width="12" height="12" fill="#161b22" opacity="0"><title>0 contributions on 2027-01-01</title><animate attributeName="opacity" from="0" to="1" dur="0.28s" begin="1.572s" fill="freeze"/></rect>
   <text x="701" y="173" text-anchor="end" class="legend-lbl">Less</text>
   <rect x="707" y="163" rx="2" ry="2" width="12" height="12" fill="#161b22"/>
   <rect x="722" y="163" rx="2" ry="2" width="12" height="12" fill="#0e4429"/>
@@ -403,7 +404,7 @@
   <rect x="767" y="163" rx="2" ry="2" width="12" height="12" fill="#39d353"/>
   <rect x="782" y="163" rx="2" ry="2" width="12" height="12" fill="#69f0a0"/>
   <text x="800" y="173" class="legend-lbl">More</text>
-  <text x="108" y="199" text-anchor="middle" class="stat-val">422</text>
+  <text x="108" y="199" text-anchor="middle" class="stat-val">423</text>
   <text x="108" y="213" text-anchor="middle" class="stat-lbl">contributions</text>
   <text x="322" y="199" text-anchor="middle" class="stat-val">4d</text>
   <text x="322" y="213" text-anchor="middle" class="stat-lbl">current streak</text>
